@@ -10,7 +10,7 @@ Omikuji Tracker keeps the slips and turns their predictions into a checklist you
 
 - **Log:** pick a photo of the slip, enter the shrine, the fortune rank and the date, then add the predictions.
 - **My slips:** a scrollable list of every slip, with a detail view.
-- **Check:** every prediction from every slip in one checklist. When you tick one off, it shows how many days after the draw it came true.
+- **Check:** every prediction from every slip in one checklist. When you tick one off, it shows how long after the draw it came true.
 - Everything is stored on the device (AsyncStorage). No account, no server.
 
 ## What's in the repo
